@@ -12,7 +12,7 @@ source:
   # (Earlier v1.0.0 needed recipes/uwham/math_h_to_cmath.patch; removed on bump.)
 
 build:
-  number: 0
+  number: 1
   # POSIX-only code (unistd.h, getopt) -> no Windows builds
   skip:
     - win
